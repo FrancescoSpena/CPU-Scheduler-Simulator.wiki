@@ -1,4 +1,4 @@
-# [Sistemi Operativi]CPU Scheduler Simulator
+
 
 ## Installation guide 
 
