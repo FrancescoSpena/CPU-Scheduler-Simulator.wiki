@@ -23,7 +23,7 @@ cd example/
 ../bin/main <num_core> <file.txt>
 ```
 
-example: 
+example of use: 
 ```
 ../bin/main 2 p*.txt
 ```
