@@ -1,11 +1,5 @@
-Welcome to the wiki!
-Below you can find the structure:
-
-
-* [Task](https://github.com/FrancescoSpena/SO_project/wiki/%5BSistemi-Operativi%5DCPU-Scheduler-Simulator/_edit#task)
-* [Code structure](https://github.com/FrancescoSpena/SO_project/wiki/%5BSistemi-Operativi%5DCPU-Scheduler-Simulator/_edit#structure-code)
-* [Installation guide](https://github.com/FrancescoSpena/SO_project/wiki/%5BSistemi-Operativi%5DCPU-Scheduler-Simulator/_edit#installation-guide)
-
+Welcome to the wiki! <br/>
+Below you will find a brief description of the task, code structure, and a handy installation guide.
 
 
 ## Task
