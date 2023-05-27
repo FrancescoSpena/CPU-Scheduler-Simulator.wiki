@@ -16,3 +16,14 @@ mkdir build && cd build
 cmake ..
 make 
 ```
+
+You can now use thi program with:
+```
+cd example/
+../bin/main <num_core> <file.txt>
+```
+
+example: 
+```
+../bin/main 2 p*.txt
+```
