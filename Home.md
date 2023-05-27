@@ -1,10 +1,10 @@
 [Sistemi Operativi]CPU Scheduler Simulator
 
-# Installation guide 
+## Installation guide 
 
 In order to install this code you have to clone it first:
 
-## In linux terminal
+### In linux terminal
 
 ```
 git clone https://github.com/FrancescoSpena/SO_project.git
