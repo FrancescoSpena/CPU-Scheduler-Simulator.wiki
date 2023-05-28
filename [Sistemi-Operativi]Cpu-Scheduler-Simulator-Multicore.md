@@ -53,12 +53,12 @@ make
 You can now use this program with:
 ```
 cd ../example/
-../bin/main <num_core> <name_files.txt>
+../build/main <num_core> <name_files.txt>
 ```
 
 example of use from the folder build: 
 ```
 cd ../example/
-../bin/main 2 p*.txt
+../build/main 2 p*.txt
 ```
 in this way the simulation was started by setting a number of cores equal to 2 and selecting all the files available in the example folder
