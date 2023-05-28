@@ -32,6 +32,10 @@ The code is based on dynamic modification of data structures at each simulation 
 * Scheduler: the central structure that implements a preemptive SJF algorithm. It not only selects the next process to execute but also modifies the data structures related to the processes. It can determine the number of occupied processors and, if needed, reassign processes according to the optimal criterion defined by SJF.
 * Fake Process: responsible for representing and managing the loading of all processes in a more convenient format for the rest of the program, using the input files provided.
 
+The presented code was obtained by modifying existing structures. Specifically: 
+* Fake OS: In the FakeOS structure, a list was added to keep track of processes in the running state, and an integer was introduced to represent the total number of system cores.
+* Scheduler: The following header was subsequently added for the sake of organization.
+
 ## Installation guide 
 
 In order to install this code you have to clone it first:
