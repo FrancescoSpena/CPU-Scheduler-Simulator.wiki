@@ -19,14 +19,6 @@ In the following code, processes are represented as files containing the followi
 
 
 ## Code structure
-Below is an illustrative figure depicting the overall structure of the code: 
-
-<center>
-
-<img src="https://drive.google.com/uc?export=view&id=1QYtuoHJ85Bobi9VHxfqnw4-UpLouue8A" width="700">
-
-</center>
-
 The code is based on dynamic modification of data structures at each simulation step. The figure below shows the most important ones:
 * Fake OS: a structure capable of representing the mock operating system. It has knowledge of all the necessary information for the proper functioning of the simulation and process manipulation.
 * Scheduler: the central structure that implements a preemptive SJF algorithm. It not only selects the next process to execute but also modifies the data structures related to the processes. It can determine the number of occupied processors and, if needed, reassign processes according to the optimal criterion defined by SJF.
